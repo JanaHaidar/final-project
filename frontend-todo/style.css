@@ -1,0 +1,52 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  align-items: center;
+}
+
+body.light-theme {
+  background-color: #7ca2c9;
+  color: #000000;
+  
+}
+
+body.dark-theme {
+  background-color: #121212;
+  color: #7ca2c9;
+}
+
+input[type="text"] {
+  padding: 8px;
+  width: 250px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+  background-color: aliceblue;
+}
+
+#task_list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+#task_list li {
+  margin-bottom: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color:beige;
+}
+
+.task-container,
+.btn-container {
+  margin-bottom: 15px;
+}
+
+
